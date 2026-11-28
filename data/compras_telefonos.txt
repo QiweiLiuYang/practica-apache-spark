@@ -1,0 +1,101 @@
+Producto,Precio,Fecha de compra,Categoría
+Usuario 2,iPhone X,665.76,2022-04-21,gama alta
+Usuario 5,OnePlus 6,543.91,2022-03-08,gama media
+Usuario 4,iPhone X,829.33,2022-03-20,gama baja
+Usuario 3,OnePlus 6,789.39,2022-07-14,gama alta
+Usuario 4,Google Pixel 2,348.64,2022-07-02,gama alta
+Usuario 5,Huawei P20 Pro,385.19,2022-03-10,gama alta
+Usuario 2,LG G7 ThinQ,996.43,2022-12-17,gama media
+Usuario 2,LG G7 ThinQ,455.95,2022-04-21,gama media
+Usuario 1,Google Pixel 2,432.49,2022-07-10,gama media
+Usuario 5,OnePlus 6,726.14,2022-04-18,gama baja
+Usuario 4,Samsung Galaxy S9,377.79,2022-09-02,gama baja
+Usuario 2,OnePlus 6,644.55,2022-08-11,gama media
+Usuario 3,OnePlus 6,957.45,2022-08-07,gama media
+Usuario 2,iPhone X,694.26,2022-03-10,gama alta
+Usuario 1,Samsung Galaxy S9,230.77,2022-07-22,gama alta
+Usuario 2,Huawei P20 Pro,562.25,2022-10-19,gama alta
+Usuario 2,OnePlus 6,475.07,2022-10-24,gama baja
+Usuario 3,Google Pixel 2,543.79,2022-12-21,gama baja
+Usuario 5,Samsung Galaxy S9,415.9,2022-08-03,gama alta
+Usuario 1,Huawei P20 Pro,524.29,2022-04-16,gama alta
+Usuario 2,Google Pixel 2,263.98,2022-08-25,gama alta
+Usuario 5,Huawei P20 Pro,595.07,2022-06-29,gama media
+Usuario 4,iPhone X,359.91,2022-12-17,gama baja
+Usuario 2,LG G7 ThinQ,952.09,2022-12-06,gama media
+Usuario 4,iPhone X,395.48,2023-02-10,gama media
+Usuario 2,Google Pixel 2,321.7,2022-11-01,gama baja
+Usuario 4,Samsung Galaxy S9,320.84,2022-10-18,gama alta
+Usuario 2,Samsung Galaxy S9,382.27,2023-01-22,gama alta
+Usuario 4,Huawei P20 Pro,650.56,2023-01-13,gama baja
+Usuario 1,OnePlus 6,620.86,2022-10-19,gama baja
+Usuario 3,Huawei P20 Pro,655.38,2022-08-22,gama alta
+Usuario 4,iPhone X,999.34,2022-06-02,gama alta
+Usuario 5,Huawei P20 Pro,589.33,2022-03-08,gama media
+Usuario 5,iPhone X,202.13,2022-06-01,gama baja
+Usuario 4,LG G7 ThinQ,825.02,2023-01-31,gama baja
+Usuario 3,Samsung Galaxy S9,443.28,2023-02-04,gama baja
+Usuario 5,Huawei P20 Pro,737.08,2023-02-16,gama baja
+Usuario 5,Samsung Galaxy S9,271.08,2023-01-12,gama baja
+Usuario 5,Huawei P20 Pro,738.03,2023-01-22,gama media
+Usuario 1,iPhone X,630.63,2022-09-18,gama baja
+Usuario 5,LG G7 ThinQ,868.29,2022-03-11,gama media
+Usuario 3,OnePlus 6,740.25,2022-08-26,gama alta
+Usuario 3,iPhone X,224.61,2022-04-01,gama media
+Usuario 3,Huawei P20 Pro,289.18,2022-06-03,gama alta
+Usuario 5,iPhone X,417.23,2022-11-27,gama media
+Usuario 1,iPhone X,751.03,2023-01-20,gama baja
+Usuario 5,LG G7 ThinQ,816.36,2023-02-11,gama alta
+Usuario 3,iPhone X,418.65,2022-10-29,gama media
+Usuario 3,Huawei P20 Pro,273.74,2023-02-19,gama media
+Usuario 1,OnePlus 6,943.31,2022-04-21,gama baja
+Usuario 5,iPhone X,826.87,2022-11-05,gama baja
+Usuario 5,Samsung Galaxy S9,788.33,2022-06-12,gama alta
+Usuario 2,Google Pixel 2,223.68,2022-11-25,gama media
+Usuario 2,LG G7 ThinQ,419.64,2022-08-18,gama baja
+Usuario 5,LG G7 ThinQ,317.64,2022-08-08,gama media
+Usuario 5,Huawei P20 Pro,879.22,2022-04-12,gama baja
+Usuario 3,iPhone X,844.46,2022-12-16,gama media
+Usuario 1,LG G7 ThinQ,434.54,2022-12-06,gama baja
+Usuario 2,OnePlus 6,285.14,2022-08-17,gama alta
+Usuario 4,Google Pixel 2,619.35,2023-01-25,gama baja
+Usuario 2,Huawei P20 Pro,380.91,2022-06-25,gama baja
+Usuario 4,iPhone X,863.81,2022-11-22,gama alta
+Usuario 3,OnePlus 6,378.83,2022-03-21,gama media
+Usuario 3,iPhone X,670.62,2022-08-23,gama baja
+Usuario 4,OnePlus 6,369.82,2023-01-14,gama alta
+Usuario 4,iPhone X,236.58,2022-11-11,gama baja
+Usuario 1,iPhone X,449.75,2022-04-03,gama media
+Usuario 5,LG G7 ThinQ,219.4,2022-09-06,gama media
+Usuario 2,LG G7 ThinQ,718.99,2022-04-30,gama baja
+Usuario 2,LG G7 ThinQ,283.17,2022-05-26,gama alta
+Usuario 1,OnePlus 6,555.67,2022-09-12,gama baja
+Usuario 2,LG G7 ThinQ,693.34,2022-04-16,gama baja
+Usuario 5,OnePlus 6,256.68,2022-10-28,gama alta
+Usuario 4,Huawei P20 Pro,753.94,2022-07-28,gama baja
+Usuario 3,OnePlus 6,590.25,2022-12-27,gama alta
+Usuario 5,LG G7 ThinQ,554.71,2022-03-09,gama alta
+Usuario 2,iPhone X,693.49,2022-11-29,gama baja
+Usuario 2,OnePlus 6,371.13,2022-11-19,gama alta
+Usuario 4,iPhone X,515.38,2022-08-25,gama baja
+Usuario 5,Samsung Galaxy S9,376.14,2022-03-01,gama alta
+Usuario 1,OnePlus 6,947.82,2022-05-09,gama baja
+Usuario 1,iPhone X,514.11,2022-05-02,gama media
+Usuario 4,Google Pixel 2,954.7,2022-02-25,gama alta
+Usuario 2,Samsung Galaxy S9,508.18,2022-04-02,gama alta
+Usuario 2,iPhone X,355.07,2023-01-11,gama baja
+Usuario 5,OnePlus 6,216.98,2022-06-21,gama alta
+Usuario 1,OnePlus 6,813.52,2023-02-12,gama alta
+Usuario 4,Google Pixel 2,317.18,2022-02-27,gama alta
+Usuario 5,Huawei P20 Pro,956.55,2022-07-01,gama alta
+Usuario 2,OnePlus 6,721.91,2022-05-20,gama alta
+Usuario 3,Huawei P20 Pro,278.45,2022-11-20,gama baja
+Usuario 5,Samsung Galaxy S9,593.4,2022-08-16,gama media
+Usuario 5,Huawei P20 Pro,200.77,2022-08-28,gama baja
+Usuario 1,Google Pixel 2,822.95,2022-12-25,gama baja
+Usuario 3,iPhone X,543.22,2022-02-25,gama media
+Usuario 1,iPhone X,717.06,2023-02-17,gama media
+Usuario 5,Google Pixel 2,934.94,2022-07-05,gama media
+Usuario 5,Google Pixel 2,311.03,2022-09-12,gama baja
+Usuario 5,iPhone X,384.99,2022-12-16,gama alta
+Usuario 4,iPhone X,384.19,2022-10-17,gama media
